@@ -16,7 +16,7 @@ function Login() {
     }
 
     alert("Login Successful!");
-    navigate("/register");
+    navigate("/dashboard");
   };
 
   return (
